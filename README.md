@@ -1,4 +1,6 @@
-# NVIDIA and Spotify Merger Model
+# 🎧 NVIDIA and Spotify Merger Model
+
+![Summary dashboard: the deal lowers NVIDIA EPS by 2.2% in FY2030E](summary.png)
 
 An Excel merger model that tests a hypothetical question: if NVIDIA (NVDA) bought Spotify (SPOT), would NVIDIA's earnings per share go up (accretive) or down (dilutive)?
 
@@ -38,7 +40,7 @@ An Excel merger model that tests a hypothetical question: if NVIDIA (NVDA) bough
 
 ## How to use it
 
-Open `NVIDIA Spotify Merger Model.xlsx` in Excel and change the yellow cells on the **Inputs** tab. Everything else recalculates.
+Open `NVIDIA Spotify Merger Model.xlsx` in Excel and change the light green cells on the **Inputs** tab. Everything else recalculates.
 
 Blue text is a typed input, black is a formula and green is a link to another tab.
 
@@ -51,4 +53,4 @@ Blue text is a typed input, black is a formula and green is a link to another ta
 - Spotify's euro figures are converted at $1.0707 per euro.
 - NVIDIA reports under US GAAP and Spotify under IFRS. No adjustments are made between the two.
 
-This is a hypothetical educational exercise. It is not investment advice, and it does not describe a real or proposed transaction.
+This is a hypothetical educational exercise. It is not investment advice, and it does not describe a real or proposed transaction. It is not affiliated with or endorsed by NVIDIA or Spotify.
